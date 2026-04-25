@@ -21,13 +21,13 @@ const weeks = [
 ];
 
 const hours = [
-  ["SUN", "12:00 – 21:00"],
-  ["MON", "12:00 – 21:00"],
-  ["TUE", "12:00 – 21:00"],
-  ["WED", "12:00 – 21:00"],
-  ["THU", "12:00 – 21:00"],
-  ["FRI", "12:00 – 22:00"],
-  ["SAT", "12:00 – 22:00"],
+  ["SUN", "12:00 PM – 9:00 PM"],
+  ["MON", "12:00 PM – 9:00 PM"],
+  ["TUE", "12:00 PM – 9:00 PM"],
+  ["WED", "12:00 PM – 9:00 PM"],
+  ["THU", "12:00 PM – 9:00 PM"],
+  ["FRI", "12:00 PM – 10:00 PM"],
+  ["SAT", "12:00 PM – 10:00 PM"],
 ];
 
 export default function Home() {
@@ -246,23 +246,17 @@ export default function Home() {
                 ))}
               </div>
             </div>
-            <div className="bg-lime border-[1.5px] border-cream aspect-[4/3] relative overflow-hidden text-ink">
-              <div
-                className="absolute inset-0"
-                style={{
-                  backgroundImage:
-                    "linear-gradient(to right, rgba(0,0,0,.15) 1px, transparent 1px), linear-gradient(to bottom, rgba(0,0,0,.15) 1px, transparent 1px)",
-                  backgroundSize: "32px 32px",
-                }}
+            <div className="border-[1.5px] border-ink aspect-[4/3] relative overflow-hidden text-ink" style={{ boxShadow: "8px 8px 0 #9bd142" }}>
+              <iframe
+                src="https://maps.google.com/maps?q=606+W+31st+St,+Chicago,+IL+60616&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style={{ border: 0, display: "block" }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Runaway Cow location"
               />
-              <div className="absolute inset-0">
-                <div className="absolute bg-cream border-[1.5px] border-ink" style={{ left: "-5%", right: "-5%", top: "62%", height: 22, transform: "rotate(-6deg)" }} />
-                <div className="absolute bg-cream border-[1.5px] border-ink" style={{ top: "-5%", bottom: "-5%", left: "30%", width: 18, transform: "rotate(8deg)" }} />
-              </div>
-              <div className="absolute flex flex-col items-center" style={{ left: "54%", top: "48%", transform: "translate(-50%,-100%)" }}>
-                <div className="w-[22px] h-[22px] rounded-full bg-pink border-[2.5px] border-ink" />
-                <div className="w-[2.5px] h-[26px] bg-ink" />
-              </div>
               <div className="absolute left-3.5 bottom-3.5 bg-paper border-[1.5px] border-ink py-2 px-3 font-mono text-[11px] tracking-[0.12em] uppercase">
                 ◉ YOU'LL FIND US HERE
               </div>
